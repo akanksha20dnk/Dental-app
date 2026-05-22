@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Dental Booking System Architect",
+  "description": "An interactive, full-stack Clean Architecture simulator and live playground for a mobile \u0026 backend Dental Booking System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
